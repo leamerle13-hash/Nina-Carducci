@@ -6,7 +6,7 @@ body {
 	font-family: 'Inter';
 	font-style: normal;
 }
-.top-header {
+.header {
 	background-color: white;
 	position: sticky;
 	top:0;
@@ -18,7 +18,7 @@ body {
 	align-items: center;
 }
 
-.top-header .name {
+.header .name {
 	font-size: 26px;
 }
 
@@ -91,10 +91,14 @@ body {
 	font-size: 30px;
 }
 .about-me__introduction {
+	display: block;
 	font-family: 'Spectral';
 	font-weight: 800;
 	font-style: italic;
-	width: 60%;
+	width: 70%;
+	font-size: 16px;
+	line-height: 1.2em;
+	margin-bottom: 1em;
 }
 #about-me p {
 	width: 80%;
@@ -113,7 +117,7 @@ body {
 }
 .nav-pills .nav-link.active, .nav-pills .show > .nav-link {
 	color: #fff;
-	background-color: #BEB45A;
+	background-color: #807732;
 	border-radius:0 ;
 }
 .nav-pills .nav-link {
@@ -158,7 +162,7 @@ body {
 	font-family: Spectral;
 	font-style: italic;
 	font-weight: 300;
-
+	font-size: 40px
 }
 .quote__author {
 	font-family: Spectral;
@@ -258,6 +262,8 @@ input[type="submit"] {
 	padding: .5em 1em
 }
 
+
+
 @media all and (max-width: 1180px) {
 	.picture {
 		flex : 2;
@@ -333,15 +339,15 @@ input[type="submit"] {
 }
 
 @media all and (max-width: 650px) {
-	.top-header {
+	.header {
 		flex-direction: column;
 		padding-inline: 0;
 	}
-	.top-header .nav, .top-header .nav ul {
+	.header .nav, .header .nav ul {
 		width: 100%;
 		padding: 0 0 0 0;
 	}
-	.top-header .nav li {
+	.header .nav li {
 		flex: 1;
 		padding-block: 1em;
 		text-align: center;
